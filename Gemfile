@@ -58,3 +58,6 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+# Setup Vite for bundling
+gem 'vite_rails'
