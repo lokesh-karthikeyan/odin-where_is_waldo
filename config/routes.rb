@@ -1,5 +1,9 @@
 Rails.application.routes.draw do
-  get "home/index"
+  root "home#index", as: :home_index
+
+  get '/sunny', to: 'home#sunny', as: :home_sunny
+  get '/winter', to: 'home#winter', as: :home_winter
+  get "*path", to: "home#index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
