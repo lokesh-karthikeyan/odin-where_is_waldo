@@ -1,0 +1,55 @@
+.container {
+  display: grid;
+  place-items: center;
+  max-width: 500px;
+  padding: 1em;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.centerContainer {
+  border: ridge 0.5em black;
+  border-radius: 0.8em;
+  padding: 1em 4em;
+  padding-bottom: 0;
+}
+
+.fullContainer {
+  width: 100%;
+  max-width: 80%;
+  height: 100svh;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+}
+
+.sunny {
+  position: relative;
+  background: url('/images/sunny.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.winter {
+  position: relative;
+  background: url('/images/winter.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.sunny .centerContainer {
+  background: var(--summer-accent);
+}
+
+.winter .centerContainer {
+  background: var(--winter-accent);
+}
+
+.btnContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.playNow {
+  margin-bottom: 1em;
+}
