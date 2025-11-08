@@ -27,12 +27,41 @@
   position: relative;
   background: url('/images/sunny.jpg') no-repeat center center;
   background-size: cover;
+  anchor-name: --sunny;
 }
 
 .winter {
   position: relative;
   background: url('/images/winter.jpg') no-repeat center center;
   background-size: cover;
+  anchor-name: --winter;
+}
+
+.sunny::before,
+.winter::before {
+  content: '';
+  position: absolute;
+  position-anchor: --sunny;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.sunny::before {
+  position-anchor: --sunny;
+}
+
+.winter::after {
+  position-anchor: --winter;
+}
+
+.sunny > *,
+.winter > * {
+  position: relative;
+  z-index: 2;
 }
 
 .sunny .centerContainer {
