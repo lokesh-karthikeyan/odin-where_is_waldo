@@ -29,8 +29,8 @@ const Home = () => {
           <section className={styles.container}>
             <h1>Where's Waldo?</h1>
             <div className={styles.btnContainer}>
-              <button className="outline" onClick={() => handleThemeChange('sunny')}>Summer</button>
-              <button className="outline" onClick={() => handleThemeChange('winter')}>Winter</button>
+              <button onClick={() => handleThemeChange('sunny')}>Summer</button>
+              <button onClick={() => handleThemeChange('winter')}>Winter</button>
             </div>
             { clicked && <button className={styles.playNow} onClick={handlePlayNow}>Play now!</button> }
           </section>
