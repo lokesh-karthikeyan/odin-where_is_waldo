@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  label: MyString
+  x: 1.5
+  'y': 1.5
+  character: one
+
+two:
+  label: MyString
+  x: 1.5
+  'y': 1.5
+  character: two
