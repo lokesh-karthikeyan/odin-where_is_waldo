@@ -1,0 +1,51 @@
+:root {
+  --default-accent: hsl(90, 33%, 67%);
+  --summer-accent: hsl(57, 85%, 77%);
+  --winter-accent: hsl(212, 90%, 92%);
+}
+
+#react-root {
+  min-height: 100svh;
+  min-width: 100%;
+  background: var(--default-accent);
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.2) 1px, transparent 1px);
+  background-size: 40px 40px;
+  overflow: auto;
+}
+
+#react-root:has(#sunny) {
+  background: var(--summer-accent);
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+#react-root:has(#winter) {
+  background: var(--winter-accent);
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 255, 0.2) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+#react-root dialog {
+  backdrop-filter: blur(5px);
+  background: transparent;
+}
+
+#react-root dialog footer {
+  border-color: black;
+}
+
+#sunny dialog article,
+#sunny dialog footer {
+  background: var(--summer-accent)
+}
+
+#winter dialog article,
+#winter dialog footer {
+  background: var(--winter-accent);
+}
