@@ -1,0 +1,19 @@
+.formContainer {
+  display: flex;
+  gap: 2em;
+}
+
+.formGroup fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+}
+
+.header {
+  padding-bottom: 0.5em;
+  border-bottom: solid 1px black;
+}
+
+.footer .submitBtn {
+  width: auto;
+}
