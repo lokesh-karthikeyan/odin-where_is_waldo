@@ -1,24 +1,11 @@
-# README
+# The Odin Project - Where's Waldo (A Photo Tagging App)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a full-stack `Rails` and `React` project inspired by the classic **Where's Waldo?** game.
+The app challenges users to find hidden characters in a busy image by clicking and tagging their locations.
+It combines interactive frontend logic with backend validation and score tracking.
 
-Things you may want to cover:
+## Tech Stack
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+- **Frontend:** React, Pico CSS, CSS Modules
+- **Backend:** Ruby on Rails
+- **Database:** PostgreSQL
