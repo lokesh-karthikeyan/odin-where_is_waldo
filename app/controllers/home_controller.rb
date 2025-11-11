@@ -7,4 +7,7 @@ class HomeController < ApplicationController
 
   def winter
   end
+
+  def leaderboard
+  end
 end
