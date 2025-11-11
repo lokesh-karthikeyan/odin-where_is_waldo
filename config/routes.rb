@@ -3,7 +3,22 @@ Rails.application.routes.draw do
 
   get '/sunny', to: 'home#sunny', as: :home_sunny
   get '/winter', to: 'home#winter', as: :home_winter
-  get "*path", to: "home#index"
+  get '/leaderboard', to: 'home#leaderboard', as: :leaderboard
+
+  namespace :api do
+    namespace :v1 do
+      post 'characters/validate', to: 'characters#validate'
+
+      resources :users, only: [:create, :index] do
+        collection do
+          get :lowest_duration
+        end
+      end
+    end
+  end
+
+  get "*path", to: redirect('/')
+
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
