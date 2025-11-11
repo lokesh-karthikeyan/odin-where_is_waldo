@@ -1,0 +1,86 @@
+.characterRowContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 1em;
+  margin-block: 2em;
+  width: 100%;
+  align-items: center;
+}
+
+.characterContainer {
+  border: solid 2px black;
+  border-radius: 0.4em;
+  padding: 0.5em;
+  background: #FFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+}
+
+.characterContainer[data-character="Waldo"] {
+  anchor-name: --waldo;
+}
+
+.characterContainer[data-character="Wenda"] {
+  anchor-name: --wenda;
+}
+
+.characterContainer[data-character="Whitebeard"] {
+  anchor-name: --whitebeard;
+}
+
+.characterContainer[data-character="Odlaw"] {
+  anchor-name: --odlaw;
+}
+
+.characterStatus {
+  position: absolute;
+  height: 2px;
+  width: 2px;
+  border: solid 2px black;
+  border-top: none;
+  border-right: none;
+  border-radius: 0 0.2em 0 0.2em;
+  padding: 1em;
+  right: 0;
+  top: 0;
+}
+
+.characterStatus[data-character="Waldo"] {
+  position-anchor: --waldo;
+}
+
+.characterStatus[data-character="Wenda"] {
+  position-anchor: --wenda;
+}
+
+.characterStatus[data-character="Whitebeard"] {
+  position-anchor: --whitebeard;
+}
+
+.characterStatus[data-character="Odlaw"] {
+  position-anchor: --odlaw;
+}
+
+.characterStatus[data-status="unfound"] {
+  background: #CCC;
+}
+
+.characterStatus[data-status="incorrect"] {
+  background: red;
+}
+
+.characterStatus[data-status="found"] {
+  background: var(--default-accent);
+}
