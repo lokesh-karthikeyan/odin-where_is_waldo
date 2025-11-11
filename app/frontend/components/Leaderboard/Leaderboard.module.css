@@ -1,0 +1,13 @@
+.fullContainer {
+  width: 100%;
+  max-width: 80%;
+  height: 100svh;
+  margin: 0 auto;
+  margin-top: 2em;
+}
+
+.homeBtnContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
